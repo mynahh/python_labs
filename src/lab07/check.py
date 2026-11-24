@@ -1,11 +1,6 @@
 import random
 
-from src.lab07.search import (
-    binary_search,
-    linear_search,
-    two_sum_brute,
-    two_sum_fast,
-)
+from src.lab07.search import binary_search, linear_search, two_sum_brute,two_sum_fast
 from src.lab07.sorting import bubble_sort, insertion_sort, selection_sort
 
 

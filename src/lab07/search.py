@@ -52,3 +52,6 @@ def two_sum_fast(nums, target) -> tuple[int, int] | None:
         seen[value] = j
 
     return None
+
+
+        
