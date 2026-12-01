@@ -6,6 +6,7 @@ def bubble_sort(nums):
             if out[j]>out[j+1]:
                 out[j],out[j+1]=out[j+1],out[j]
     return out
+
 def insertion_sort(nums):
     out=nums.copy()
     for i in range(1,len(out)):
@@ -16,6 +17,7 @@ def insertion_sort(nums):
             j-=1
         out[j+1]=key
     return out
+
 def selection_sort(nums):
     out=nums.copy()
     n=len(out)
