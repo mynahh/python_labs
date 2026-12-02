@@ -26,3 +26,19 @@ def students_from_json(path) -> list[dict]:
         except ValueError as exc:
             raise ValueError(f"Запись {number}: {exc}") from exc
     return students
+
+
+if __name__ == "__main__":
+    from pathlib import Path
+
+    input_path = Path("data/samples/lab08/students_input.json")
+    output_path = Path("data/out/lab08/students_output.json")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
+    students = students_from_json(input_path)
+    students_to_json=(students, output_path)
+    restored = students_from_json(output_path)
+
+    print(restored)
+    print("Записи совпали:", students == restored)
+# python3 -m src.lab08.serialize
