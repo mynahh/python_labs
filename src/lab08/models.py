@@ -91,3 +91,18 @@ def student_from_dict(d: dict) -> dict:
     if missing:
         raise ValueError(f"отсутствуют обязательные поля Student: {missing}")
     return make_student(**{key: d[key] for key in STUDENT_FIELDS})
+
+if __name__ == "__main__":
+    student = make_student(
+        "Иванов Иван Иванович", "2007-09-20", "БИВТ-25-4-4", 4.3
+    )
+
+    print("=== Карточка студента ===")
+    print(format_student(student))
+
+    print("\n=== Проверка GPA = 7 ===")
+    try:
+        make_student(student["fio"], student["birthdate"], student["group"], 7)
+    except ValueError as error:
+        print(f"ValueError: {error}")
+#python3 -m src.lab08.models
