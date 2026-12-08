@@ -88,7 +88,7 @@ def is_balanced(s: str) -> bool:
     return stack_is_empty(st)
 
 ```
-### bench.py
+### inked_list.py
 ```python
 """Функции над односвязным списком."""
 
@@ -197,7 +197,7 @@ def ll_repr(head: Node | None) -> str:
     return " -> ".join(parts)
 
 ```
-### linked_list.py
+### bench.py
 ```python
 """Сравнение времени серий операций и выгрузка измерений в CSV."""
 
