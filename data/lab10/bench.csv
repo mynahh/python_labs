@@ -1,0 +1,5 @@
+operation,n,list_s,alternative,alternative_s,speedup
+dequeue,10000,0.010591917,deque,0.000375917,28.176
+dequeue,100000,1.165184583,deque,0.002240042,520.162
+prepend,10000,0.009126041,linked list,0.000864250,10.559
+prepend,100000,1.265978208,linked list,0.009998125,126.622
